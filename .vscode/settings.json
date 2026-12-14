@@ -1,0 +1,14 @@
+{
+  "dotnet.defaultSolution": "Lab2.BankingProject.sln",
+  "cucumberautocomplete.steps": [
+    "BankingProject.Tests/StepDefinitions/*.cs"
+  ],
+  "cucumberautocomplete.syncfeatures": "BankingProject.Tests/Features/*.feature",
+  "files.associations": {
+    "*.feature": "feature"
+  },
+  "files.exclude": {
+    "**/bin": true,
+    "**/obj": true
+  }
+}
